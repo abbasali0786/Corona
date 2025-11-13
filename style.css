@@ -1,0 +1,700 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: druk, sans-serif;
+}
+
+html,
+body {
+    height: 100%;
+    width: 100%;
+    /* background-color: red; */
+}
+
+@font-face {
+    font-family: druk;
+    src: url(./fonts/Druk-Bold.ttf);
+}
+
+@font-face {
+    font-family: copper;
+    src: url(./fonts/copperplate-b-webfont.ttf);
+}
+
+@font-face {
+    font-family: yank;
+    src: url(./fonts/yank-webfont.ttf);
+}
+
+@font-face {
+    font-family: robot;
+    src: url(./fonts/robotoslab-regular-webfont.ttf);
+}
+
+#main {
+    position: relative;
+    background-color: #ffffff;
+    overflow-x: hidden;
+    /* padding: 0 10vw; */
+
+}
+
+#nav1 {
+    z-index: 999;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: fixed;
+    padding: 2vh 2vw 2vh 8vw;
+    width: 100vw;
+    /* background-color: red; */
+
+}
+
+#nav1 img {
+    background-color: #0c234081;
+    color: #0c2340;
+    width: 10vw;
+}
+
+#nav1 button {
+    padding: 1.5vh 1.5vw;
+    color: #ffffff;
+    font-size: 1vw;
+    border: none;
+    background-color: #0c2340;
+    letter-spacing: 0.1vw;
+}
+
+#nav2 {
+    z-index: 999;
+    position: fixed;
+    transform: translate(-50%, -50%);
+    top: 50%;
+    left: 3%;
+    height: 90vh;
+    border-right: 4px ridge black;
+    width: 7vw;
+    padding: 0 3vw;
+
+}
+
+#nav2 i {
+    font-size: 1.5vw;
+    margin-top: 3vh;
+    display: block;
+}
+
+.bottle {
+    position: absolute;
+    left: 50vw;
+    top: 50vh;
+    -webkit-transform: translate(-50%, -50%) rotate(90deg) ;
+    -ms-transform: translate(-50%, -50%) rotate(90deg) ;  
+    transform: translate(-50%, -50%) rotate(90deg) ;
+    z-index: 99;
+    height: 46vw;
+}
+
+#start {
+    height: 100vh;
+    overflow: hidden;
+    width: 100%;
+    display: -webkit-box;
+    display: -ms-flexbox; 
+    display: flex;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    -webkit-box-pack: center;
+    -ms-flex-pack: center;
+    justify-content: center;
+    position: relative;
+}
+
+#start>h1 {
+    font-family: druk heavy;
+    /* background: url(./images/hero-background.jpg); */
+    background-position: center;
+    background-size: cover;
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    position: relative;
+    background-color: #0c2340;
+    -webkit-font-smoothing: antialiased;
+    width: 70vw;
+    font-size: 17vw;
+    cursor: default;
+    margin-top: -5vh;
+    line-height: 13.5vw;
+    text-transform: uppercase;
+    text-align: center;
+    z-index: 97;
+    background-repeat: no-repeat;
+}
+
+#start h1::before {
+
+    content: "";
+    background-image: url(./images/texture.png);
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    left: 0;
+}
+
+#page-1 {
+    position: relative;
+    height: 100vh;
+    width: 100vw;
+}
+
+#page-1 #midset {
+    position: relative;
+    /* height: 60vh; */
+    width: 100vw;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 2vh 2vw 2vh 8vw;
+
+}
+
+#midset #midleft {
+    height: 100%;
+    width: 65%;
+}
+
+
+#midleft>p {
+    font-family: yank;
+    font-size: 30px;
+}
+
+#midleft h1 {
+    position: relative;
+    font-size: 7vw;
+    width: 20vw;
+    line-height: 6vw;
+    margin: 5vh 0;
+}
+
+#midleft h1::before {
+
+    content: "";
+    background-image: url(./images/texture.png);
+    position: absolute;
+    height: 100%;
+    width: 100%;
+}
+
+#midleft span p {
+    font-family: sans-serif;
+    width: 30vw;
+    font-weight: 400;
+    font-size: 20px;
+}
+
+#midleft button {
+    background-color: #0c2340;
+    color: #ffffff;
+    padding: 1.5vh 2.5vw;
+    font-size: 20px;
+    margin: 5vh 0;
+}
+
+#midset #midright {
+    height: 100%;
+    width: 35%;
+    padding: 5vh 5vw;
+    border: 2px solid #0c2340;
+}
+
+#midset #midright span {
+    font-size: 3vw;
+}
+
+#midright .under {
+    margin: 5vh 0;
+}
+
+#midright .under h1 {
+    font-size: 2vw;
+}
+
+#midright .under>p {
+    font-weight: 100;
+    font-family: sans-serif;
+    font-size: 14px;
+    border-bottom: 2px solid #0c2340;
+}
+
+#midright .under .percent {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+}
+
+.percent h2 {
+    font-size: 5vw;
+}
+
+.percent p {
+    margin-top: 10px;
+    font-family: sans-serif;
+    font-size: 12px;
+    width: 25vh;
+}
+
+#page-2 {
+    position: relative;
+}
+
+#page-2 h1 {
+    color: #efc654;
+    width: 100vw;
+    font-size: 45vh;
+    text-align: center;
+}
+
+#page-2 h1::before {
+
+    content: "";
+    background-image: url(./images/texture.png);
+    position: absolute;
+    height: 100%;
+    width: 100%;
+}
+
+#midset2 {
+    position: relative;
+    padding: 2vh 4vw 2vh 8vw;
+
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+}
+
+#midset2 #leftmid2 #img {
+    position: relative;
+    height: 35vh;
+    width: 30vw;
+    background-color: #0c2340;
+}
+
+#midset2 #leftmid2 img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+#midset2 #leftmid2 #img i {
+    color: white;
+    background-color: #0c2340;
+    border-radius: 50%;
+    padding: 1rem;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+}
+
+#midset2 #leftmid2 p {
+    font-family: yank;
+    font-size: 25px;
+    font-weight: 500;
+    width: 25vw;
+    margin-bottom: 2vh;
+}
+
+#midset2 #rightmid2>p {
+    width: 25vw;
+    font-family: robot;
+}
+
+#style h2 {
+    margin: 3vh 0;
+    font-size: 3vw;
+}
+
+#style p {
+    width: 25vw;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #0c2340;
+    font-weight: 400;
+    margin: 2vh 0;
+}
+
+#images {
+    padding: 2vh 4vw 2vh 8vw;
+}
+
+#flex-img {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+}
+
+
+.img1 {
+    position: relative;
+    height: 50vh;
+}
+
+#flex-img .img2 {
+    position: relative;
+
+    margin-left: 15vw;
+    height: 50vh;
+}
+
+#flex-img .img3 {
+    position: relative;
+    height: 60vh;
+}
+
+#images img {
+    height: 100%;
+}
+
+#images .img4 {
+    height: 55vh;
+    width: 100vw;
+    position: relative;
+}
+
+#images .img4 img {
+    transform: rotate(-15deg);
+    position: absolute;
+    left: 3%;
+    top: -25%;
+    height: 55vh;
+}
+
+#images .detl {
+    position: absolute;
+    text-align: center;
+    width: 15vw;
+    top: 7vh;
+    left: 6vw;
+    color: #ffffff;
+}
+
+#images .detl i {
+    font-size: 30px;
+}
+
+#images .img3 .detl {
+    left: 10vw;
+}
+
+#images .detl h2 {
+    border-bottom: 2px solid white;
+    width: fit-content;
+    position: relative;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    margin: 3vh 0 .5vh 0;
+}
+
+#images .detl p {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: 100;
+    font-size: 15px;
+}
+
+#page-3 {
+    position: relative;
+    text-align: center;
+    min-height: 100vh;
+
+}
+
+#page-3>p {
+    font-family: yank;
+    font-size: 2rem;
+}
+
+#page-3 h1 {
+    position: relative;
+    font-size: 10rem;
+    line-height: 9rem;
+}
+
+#page-3 h1::before {
+
+    content: "";
+    background-image: url(./images/texture.png);
+    position: absolute;
+    height: 100%;
+    width: 100%;
+}
+
+#page-3 #ipa-bottle {
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    margin-left: 30px;
+    gap: 80px;
+}
+
+#page-3 .ipas img {
+    height: 50vh;
+    width: 7vw;
+}
+
+#page-3 .ipas p {
+    font-family: robot;
+    margin-bottom: 2vh;
+
+}
+
+#page-4 {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12vh 2vw 12vh 8vw;
+
+}
+
+#page-4 img {
+    width: 50vw;
+    height: 60vh;
+    object-fit: cover;
+    object-position: center;
+}
+
+#page-4 .recipes {
+    width: 30vw;
+}
+
+#page-4 .recipes h2 {
+    font-family: yank;
+    font-size: 2.5rem;
+    font-weight: 100;
+}
+
+#page-4 .recipes h1 {
+    font-family: copper, sans-serif;
+    font-size: 3.5rem;
+    width: 30vw;
+    margin: 5vh 0;
+}
+
+#page-4 .recipes p {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+#page-4 .recipes button {
+    background-color: #0c2340;
+    padding: 1vh 2vw;
+    margin-top: 3vh;
+    color: #ffffff;
+}
+
+@media (max-width: 1024px) {
+
+    #nav1 img {
+        width: 18vw;
+    }
+
+    #nav1 button {
+        font-size: 1.8vw;
+    }
+
+    .bottle {
+        height: 60vw;
+    }
+
+    #start > h1 {
+        font-size: 22vw;
+        line-height: 18vw;
+        width: 90vw;
+    }
+
+    #midset {
+        flex-direction: column;
+        padding: 5vh 4vw;
+        gap: 5vh;
+    }
+
+    #midleft, #midright {
+        width: 100%;
+    }
+
+    #midright {
+        padding: 5vh 4vw;
+    }
+
+    #midleft span p {
+        width: 70vw;
+        font-size: 22px;
+    }
+
+    #midright .percent h2 {
+        font-size: 12vw;
+    }
+
+    #page-2 h1 {
+        font-size: 30vh;
+    }
+
+    #midset2 {
+        flex-direction: column;
+        gap: 6vh;
+    }
+
+    #midset2 #leftmid2 p,
+    #midset2 #rightmid2 p {
+        width: 80vw;
+        font-size: 20px;
+    }
+
+    #flex-img {
+        flex-direction: column;
+        gap: 5vh;
+    }
+
+    #images .img4 {
+        height: 40vh;
+    }
+
+    #page-3 h1 {
+        font-size: 6rem;
+        line-height: 5.5rem;
+    }
+
+    #page-3 #ipa-bottle {
+        flex-wrap: wrap;
+        gap: 40px;
+    }
+
+    #page-3 .ipas img {
+        width: 15vw;
+        height: auto;
+    }
+
+    #page-4 {
+        flex-direction: column;
+        gap: 5vh;
+        padding: 8vh 6vw;
+    }
+
+    #page-4 img {
+        width: 90vw;
+        height: auto;
+    }
+
+    #page-4 .recipes {
+        width: 90vw;
+    }
+}
+
+@media (max-width: 600px) {
+
+    #nav1 {
+        padding: 2vh 5vw;
+    }
+
+    #nav1 img {
+        width: 32vw;
+    }
+
+    #nav1 button {
+        padding: 1vh 5vw;
+        font-size: 3.5vw;
+    }
+
+    #nav2 {
+        display: none; 
+    }
+
+    .bottle {
+        height: 90vw;
+        rotate: 0deg !important;
+        top: 55vh;
+    }
+
+    #start > h1 {
+        font-size: 28vw;
+        line-height: 24vw;
+        width: 100vw;
+    }
+
+    #midleft > p {
+        font-size: 20px;
+    }
+
+    #midleft h1 {
+        font-size: 14vw;
+        width: 60vw;
+        line-height: 13vw;
+    }
+
+    #midleft span p {
+        width: 90vw;
+        font-size: 16px;
+    }
+
+    #midright {
+        padding: 4vh 6vw;
+    }
+
+    #midright .percent h2 {
+        font-size: 18vw;
+    }
+
+    #page-2 h1 {
+        font-size: 20vh;
+    }
+
+    #midset2 #leftmid2 #img {
+        width: 90vw;
+        height: 35vh;
+    }
+
+    #midset2 #rightmid2 p {
+        width: 90vw;
+    }
+
+    #flex-img img,
+    #images .img3 img,
+    #images .img2 img {
+        width: 90vw;
+        height: auto;
+    }
+
+    #images .img4 img {
+        height: 35vh;
+        left: 10%;
+        top: -10%;
+        transform: rotate(-5deg);
+    }
+
+    #page-3 h1 {
+        font-size: 4rem;
+        line-height: 3.8rem;
+    }
+
+    #page-3 .ipas img {
+        width: 22vw;
+    }
+
+    #page-4 img {
+        width: 95vw;
+    }
+
+    #page-4 .recipes h1 {
+        font-size: 2.2rem;
+    }
+
+    #page-4 .recipes h2 {
+        font-size: 1.8rem;
+    }
+
+    #page-4 .recipes {
+        width: 90vw;
+    }
+}
